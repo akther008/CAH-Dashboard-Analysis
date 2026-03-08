@@ -1,0 +1,16 @@
+{
+  "name": "cah-student-dashboard",
+  "version": "1.0.0",
+  "description": "C. Abdul Hakeem College of Arts and Science (Autonomous) — Student Analytics Dashboard 2023-2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["dashboard", "student", "analytics", "college"],
+  "author": "C. Abdul Hakeem College",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
